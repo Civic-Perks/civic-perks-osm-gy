@@ -4,21 +4,21 @@
   "iso": "GY",
   "name": "Guyana"
  },
- "at": "2026-12-09T21:06:36Z",
+ "at": "2026-12-22T09:34:57Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 8200,
+ "count": 8223,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 8200,
-   "bytes": 590459,
+   "count": 8223,
+   "bytes": 592317,
    "south": 1.6513,
    "north": 8.55
   }
  ],
- "bytes": 590459,
+ "bytes": 592317,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -29,12 +29,21 @@
    {
     "file": "cities/part-0001.json",
     "count": 1273,
-    "bytes": 85867,
+    "bytes": 85873,
     "south": 1.6261,
     "north": 8.3773
    }
   ],
-  "bytes": 85867
+  "bytes": 85873
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T09:34:57Z",
+  "count": 126,
+  "routes": 8,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-gy",
  "repositoryOf": 1,
